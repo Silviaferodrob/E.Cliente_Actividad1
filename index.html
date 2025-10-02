@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrito</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>AgoodShop</h1>
+  <hr>
+
+  <!-- Contenedor del carrito -->
+  <div class="contenedor-carrito">
+    
+    <!-- Tabla de productos -->
+    <table class="tabla-productos">
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Pr. Unidad</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody id="lista-productos">
+        <!-- Los productos se insertan aquí con JS -->
+      </tbody>
+    </table>
+
+    <!-- Resumen del carrito -->
+    <div class="resumen-carrito">
+      <h3>Total</h3>
+      <div id="lista-resumen"></div>
+      <hr>
+      <p><strong>TOTAL</strong> <span id="precio-total">0€</span></p>
+    </div>
+  </div>
+
+  <script src="carrito.js"></script>
+</body>
+</html>
